@@ -1,4 +1,4 @@
-Manual do Usuário!
+Manual do Usuário do SEI++
 ---
 
 Para fazer...
